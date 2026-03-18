@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MarvelComicsHGF/MarvelComicsHGF.csproj" />
+  <Project Path="TestingNugetComics/TestingNugetComics.csproj" />
+</Solution>
